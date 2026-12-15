@@ -1,0 +1,11 @@
+[package]
+name = "cb-nnue"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "cb_nnue"
+path = "src/lib.rs"
+
+[dependencies]
+cb-core = { path = "../core" }
